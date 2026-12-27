@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Frame adaptive icon — monochrome layer (Android 13+ themed icons).
+  Same mark as the foreground, single-colour white.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:pathData="M39,31 L69,31 A8,8 0 0 1 77,39 L77,69 A8,8 0 0 1 69,77 L39,77 A8,8 0 0 1 31,69 L31,39 A8,8 0 0 1 39,31 Z" />
+
+    <group android:strokeColor="#FFFFFF" android:strokeWidth="5" android:strokeLineCap="round">
+        <path android:pathData="M35,43 L35,37 Q35,35 37,35 L43,35" android:fillColor="#00000000" />
+        <path android:pathData="M65,35 L71,35 Q73,35 73,37 L73,43" android:fillColor="#00000000" />
+        <path android:pathData="M43,73 L37,73 Q35,73 35,71 L35,65" android:fillColor="#00000000" />
+        <path android:pathData="M73,65 L73,71 Q73,73 71,73 L65,73" android:fillColor="#00000000" />
+    </group>
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46,43 L46,65 L65,54 Z" />
+</vector>

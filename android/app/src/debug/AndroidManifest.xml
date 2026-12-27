@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Deliberately empty. Flutter's template adds INTERNET here for hot
+         reload; this project ships with no INTERNET permission in any build
+         type, so the debug manifest must not reintroduce it. -->
+</manifest>

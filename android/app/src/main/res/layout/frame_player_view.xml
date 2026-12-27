@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The video surface is a TextureView, not a SurfaceView.
+
+  A SurfaceView is composited in its own window layer above the Flutter scene,
+  so everything Flutter draws on top of the platform view (the whole controls
+  overlay: play, seek bar, exit, subtitles menu) was hidden behind the video.
+  A TextureView is composited with the Flutter layer, so the Dart overlay shows.
+-->
+<androidx.media3.ui.PlayerView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/frame_player_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black"
+    app:surface_type="texture_view"
+    app:use_controller="false"
+    app:show_buffering="never"
+    app:resize_mode="fit" />

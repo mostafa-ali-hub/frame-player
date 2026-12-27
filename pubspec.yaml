@@ -1,0 +1,74 @@
+name: frame
+description: "Frame — a personal offline Android video player. No ads, no accounts, no tracking, no internet."
+# NOTE: "frame" is the working title. The package name below (com.frame.player)
+# is a clearly-marked placeholder. See README-DEVELOPER.md for how to change it.
+publish_to: "none"
+version: 1.4.3+143
+
+environment:
+  sdk: ^3.14.0
+  flutter: ">=3.50.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State management — Riverpod 3.x (new Notifier API; no code generation used)
+  flutter_riverpod: ^3.5.0
+  # Navigation
+  go_router: ^18.2.1
+  # Local database — Drift + SQLite (code generation via drift_dev)
+  drift: ^2.36.0
+  sqlite3_flutter_libs: ^0.6.0
+  # Biometric / device-credential app lock
+  local_auth: ^3.0.4
+  # Encrypted key/value storage (Android Keystore-backed)
+  flutter_secure_storage: ^11.2.0
+  # File system paths (cache dir for thumbnails)
+  path_provider: ^2.1.7
+  # Stable UUIDs for local identifiers
+  uuid: ^4.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  # Code generation: Drift tables + Pigeon platform channels
+  drift_dev: ^2.36.0
+  build_runner: ^2.17.2
+  pigeon: ^31.1.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/images/logo.svg
+
+  fonts:
+    - family: NotoSansArabic
+      fonts:
+        - asset: assets/fonts/NotoSansArabic-Regular.ttf
+          weight: 400
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Regular.ttf
+          weight: 400
+    - family: IBMPlexSansArabic
+      fonts:
+        - asset: assets/fonts/IBMPlexSansArabic-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/IBMPlexSansArabic-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/IBMPlexSansArabic-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/IBMPlexSansArabic-Bold.ttf
+          weight: 700
+    - family: Inter
+      fonts:
+        # Variable font (opsz,wght). Flutter uses the default instance;
+        # bold weights are synthesized. Licensed under the OFL (see OFL-Inter.txt).
+        - asset: assets/fonts/Inter.ttf
+          weight: 400
